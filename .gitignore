@@ -1,0 +1,11 @@
+.env
+*.key
+*.pem
+*.secret
+node_modules/
+dist/
+__pycache__/
+.DS_Store
+*.log
+*.pyc
+venv/
